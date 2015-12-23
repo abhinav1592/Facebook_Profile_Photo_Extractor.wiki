@@ -7,7 +7,7 @@ It fetches the HTML source code for that particular URL and extracts facebook-id
 After that we need to just append the URL onto the simple query and use urlib in python to get that image and save that in a local-filename.jpg.
 
 Libraries used:
-1) BeautifulSoup 4
-2) PIL
-3) Requests
-4) Tkinter
+1. BeautifulSoup 4
+2. PIL
+3. Requests
+4. Tkinter
